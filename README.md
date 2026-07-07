@@ -14,7 +14,14 @@ from customer churn to rider performance analysis.
 - VS Code
 
 ---
-
+## 🗂️ Project Highlights
+- ✅ Created and managed a MySQL database (`foodify`)
+- ✅ Designed 5 normalized tables for customers, restaurants, orders, riders, and deliveries
+- ✅ Imported structured CSV data into each table
+- ✅ Cleaned and handled null/missing data
+- ✅ Solved 15 real-world business problems using SQL (e.g., customer churn, top restaurants, city rankings)
+- ✅ ER Diagram generated using MySQL Workbench
+- 🔄 Power BI dashboard — coming soon
 ## 🗄️ Database Structure
 The database consists of 5 normalized tables:
 
@@ -85,10 +92,18 @@ Foodify-SQL-Project/
 - **Anil Singh** is the fastest rider (avg delivery: 11:44 min)
 
 ---
+## 🧠 Skills Demonstrated
 
-## 🔮 What's Next
-- Power BI dashboard to visualize key insights
-- Add more advanced queries (customer segmentation, seasonal trends)
+- Database Design
+- Relational Modeling
+- Data Cleaning
+- SQL Joins
+- Aggregate Functions
+- Window Functions
+- CTEs
+- Subqueries
+- CASE Expressions
+- Date & Time Functions
 
 ## 👨‍💻 About Me
 I'm a final-year B.Tech CSE student exploring data analytics. 
